@@ -20,5 +20,6 @@ targets:
     mode: development
     default: true
     workspace:
-      host: https://<your-databricks-workspace>
+      host: https://dbc-57d173dd-cdc0.cloud.databricks.com
+      profile: martitr2010@gmail.com
       root_path: /Workspace/Users/${workspace.current_user.userName}/.bundle/${bundle.name}/${bundle.target}
